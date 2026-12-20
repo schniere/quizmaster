@@ -79,6 +79,11 @@ public class Main {
                 List.of("id_ed25519", "id_ed25519.pub", "known_hosts"),
                 1));
 
+        quiz.addQuestion(new Question(
+                "Du hast ein Projekt von GitHub auf deinen Computer geklont und Änderungen am Code vorgenommen.Was macht der Befehlt git push",
+                List.of("Er lädt die neuesten Änderungen von GitHub herunter.", "Er überträgt deine lokalen Commits auf GitHub.", "Er speichert deine Änderungen lokal?"),
+                2));
+
         return quiz;
     }
 }
